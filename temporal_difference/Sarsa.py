@@ -69,7 +69,7 @@ if __name__ == '__main__':
                     pbar.set_postfix({'episode':'%d' % (num_episodes/10 * i + i_episode),'return':'%.3f' % np.mean(return_list[-10:])})
                 pbar.update(1)
 
-
+dwads
     episodes_list = list(range(len(return_list)))
     plt.plot(episodes_list,return_list)
     plt.xlabel('Episodes')
