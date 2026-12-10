@@ -131,12 +131,12 @@ if __name__ == '__main__':
     plt.title('DQN on {}'.format(env_name))
     plt.show()
 
-    # mv_return = rl_utils.moving_average(return_list,9)
-    # plt.plot(episode_list,mv_return)
-    # plt.xlabel('Episodes')
-    # plt.ylabel('Returns')
-    # plt.title('DQN on {}'.format(env_name))
-    # plt.show()
+    mv_return = rl_utils.moving_average(return_list,9)
+    plt.plot(episode_list,mv_return)
+    plt.xlabel('Episodes')
+    plt.ylabel('Returns')
+    plt.title('DQN on {}'.format(env_name))
+    plt.show()
 
 
 
