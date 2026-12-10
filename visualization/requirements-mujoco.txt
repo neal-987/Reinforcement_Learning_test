@@ -1,0 +1,4 @@
+# NumPy is provided by the project's existing Python environment.
+mujoco-core==4.1.0
+glfw==2.11.1
+PyOpenGL==3.1.10

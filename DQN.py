@@ -1,6 +1,11 @@
 import random
 import gym
 import numpy as np
+
+# Initialize NumPy's MKL/OpenMP before PyTorch to avoid duplicate-runtime errors
+# in this Windows Conda environment when plotting after training.
+np.linalg.inv(np.eye(1))
+
 import collections
 from tqdm import tqdm
 import torch
